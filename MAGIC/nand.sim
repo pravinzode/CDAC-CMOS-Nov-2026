@@ -1,0 +1,12 @@
+| units: 1e+06 tech: sky130A format: MIT
+x B Y VDD w_n65_n40# s=3900,190 d=3000,220 l=20 w=60 x=155 y=-19 sky130_fd_pr__pfet_01v8
+x A Y a_25_n160# SUB s=3000,220 d=3900,190 l=20 w=60 x=5 y=-159 sky130_fd_pr__nfet_01v8
+x A VDD Y w_n65_n40# s=3000,220 d=3900,190 l=20 w=60 x=5 y=-19 sky130_fd_pr__pfet_01v8
+x B a_25_n160# GND SUB s=3900,190 d=2700,210 l=20 w=60 x=155 y=-159 sky130_fd_pr__nfet_01v8
+R GND 211
+R Y 731
+R VDD 1380
+R B 616
+R A 677
+R a_25_n160# 260
+R w_n65_n40# 2805
